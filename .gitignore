@@ -23,3 +23,6 @@ AGENTS.md
 *.ai-prompt
 *.ai-draft
 ai-scratchpad/
+
+# npm 의존성을 점 폴더(.store)에 두어 옵시디언 색인에서 빼는 설정(로컬 전용)
+.npmrc
